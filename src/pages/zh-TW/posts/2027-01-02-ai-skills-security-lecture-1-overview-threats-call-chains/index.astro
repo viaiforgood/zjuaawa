@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  lang="zh-TW"
+  title="Skills 是什麼，風險從哪一層開始｜AI Skills 安全系列第 1 講"
+  description="【AI Skills 安全系列】第 1 講：綜述、威脅入口與調用鏈。2027年1月2日（週六）美西 PST 17:30–18:30｜美東 EST 20:30–21:30｜台北/北京時間 1月3日 09:30–10:30，Michael Huo 主講。Zoom 線上全程免費（Luma: https://luma.com/i2jlvadz）。"
+  path="/zh-TW/posts/2027-01-02-ai-skills-security-lecture-1-overview-threats-call-chains/"
+>
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10 md:py-16">
+    <a href="/zh-TW/" class="inline-flex items-center gap-x-2 text-sm text-blue-400 hover:text-blue-300 mb-8 transition-colors">
+      <i class="fa-solid fa-arrow-left"></i>
+      <span>返回首頁</span>
+    </a>
+
+    <article class="space-y-8">
+      <header class="border-b border-slate-800 pb-6 space-y-3">
+        <div class="flex items-center gap-x-3 text-xs text-slate-400 flex-wrap gap-y-2">
+          <time datetime="2027-01-02" class="font-medium text-slate-300">2027年1月2日（週六）</time>
+          <span>·</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-semibold">AI Skills 安全系列 · 第 1 講</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 font-semibold">線上 Zoom 全程免費</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-white leading-tight">
+          Skills 是什麼，風險從哪一層開始
+        </h1>
+        <p class="text-base sm:text-lg font-semibold text-cyan-300">
+          綜述、威脅入口與調用鏈
+        </p>
+        <p class="text-sm sm:text-base text-slate-400">
+          AI Skills Security Series · Lecture 1 — What Skills Are, and Where the Risk Begins
+        </p>
+      </header>
+
+      <div class="text-slate-300 text-base md:text-lg leading-relaxed space-y-6">
+        <section class="p-5 rounded-2xl bg-slate-900/70 border border-sky-500/30 space-y-2 text-sm sm:text-base text-slate-200">
+          <h2 class="text-lg sm:text-xl font-bold text-sky-300 mb-2">📅 時間與報名入會</h2>
+          <p><strong>日期：</strong>2027年1月2日（週六）</p>
+          <p><strong>美西（PST）：</strong>17:30 – 18:30 ｜ <strong>美東（EST）：</strong>20:30 – 21:30</p>
+          <p><strong>台北/北京時間（CST）：</strong>2027年1月3日（週日）09:30 – 10:30</p>
+          <p><strong>形式：</strong>線上 Zoom（全程免費，歡迎轉發）</p>
+          <p><strong>Luma 報名：</strong><a href="https://luma.com/i2jlvadz" target="_blank" rel="noopener noreferrer" class="text-amber-300 underline hover:text-amber-200">https://luma.com/i2jlvadz</a></p>
+          <p><strong>Zoom 連結：</strong><a href="https://zoom.us/j/91970361097?pwd=Ik8ab1Y1ZCo1gnXa0D36J3psiLBCe6.1" target="_blank" rel="noopener noreferrer" class="text-sky-300 underline hover:text-sky-200 break-all">https://zoom.us/j/91970361097?pwd=Ik8ab1Y1ZCo1gnXa0D36J3psiLBCe6.1</a></p>
+          <p><strong>Meeting ID：</strong>919 7036 1097 ｜ <strong>Passcode：</strong>18970521</p>
+          <div class="pt-3 flex flex-wrap gap-2.5 text-xs sm:text-sm">
+            <a href="https://luma.com/i2jlvadz" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold transition-colors">
+              <i class="fa-solid fa-calendar-check"></i>
+              <span>Luma 免費報名</span>
+            </a>
+            <a href="https://zoom.us/j/91970361097?pwd=Ik8ab1Y1ZCo1gnXa0D36J3psiLBCe6.1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold transition-colors">
+              <i class="fa-solid fa-video"></i>
+              <span>加入 Zoom 會議</span>
+            </a>
+            <a href="https://www.youtube.com/playlist?list=PLG4UUYcE6oTs" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-bold transition-colors">
+              <i class="fa-solid fa-list"></i>
+              <span>系列播放列表</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="p-5 rounded-2xl bg-slate-900/70 border border-cyan-500/30 space-y-3 text-sm sm:text-base text-slate-200">
+          <h2 class="text-lg sm:text-xl font-bold text-cyan-300">🧭 本講內容</h2>
+          <ul class="list-disc pl-5 space-y-2 text-slate-300">
+            <li>Skills 定義與平台現狀綜述</li>
+            <li>能力模型：模型提議 vs 運行時執行</li>
+            <li>風險入口與調用鏈威脅</li>
+            <li>真實案例簡述與系列地圖</li>
+          </ul>
+          <p class="pt-2 text-cyan-200 font-semibold border-t border-slate-800">
+            全程免費，歡迎轉發。
+          </p>
+        </section>
+
+        <section class="p-5 rounded-2xl bg-slate-900/70 border border-slate-800 space-y-4">
+          <h2 class="text-lg sm:text-xl font-bold text-white">🎙 主講嘉賓</h2>
+          <div class="p-4 rounded-2xl bg-slate-950/75 border border-sky-500/30 space-y-2.5">
+            <div class="flex items-center gap-3">
+              <img src="/images/2026-12-11-michael-huo.jpg" alt="霍明旭 (Michael Huo)" class="w-16 h-16 rounded-full object-cover border-2 border-sky-400 shrink-0" />
+              <div>
+                <h3 class="font-bold text-white text-base sm:text-lg">霍明旭 (Michael Huo)</h3>
+                <p class="text-xs sm:text-sm font-semibold text-sky-300">Principal Engineer &amp; System Architect</p>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">28 年軟體與 AI 平台架構經驗；VI AI Foundation &amp; VI AI for Good Foundation 主席；校友訊（Alumni Signal）主編；北卡浙大校友會創會理事副會長。</p>
+          </div>
+        </section>
+
+        <section class="p-5 rounded-2xl bg-slate-900/70 border border-slate-800 space-y-2 text-sm sm:text-base text-slate-200">
+          <h2 class="text-lg sm:text-xl font-bold text-white">🏛 主辦與協辦單位</h2>
+          <ul class="list-disc pl-5 space-y-1 text-slate-300">
+            <li>VI AI Foundation &amp; VI AI for Good Foundation（<a href="https://viaiforgood.org/zh-TW/posts/2027-01-02-ai-skills-security-lecture-1-overview-threats-call-chains/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 underline">viaiforgood.org</a>）</li>
+            <li>Alumni Signal（校友訊 · <a href="https://alumnisignal.org/zh-TW/events/2027-01-02-ai-skills-security-lecture-1-overview-threats-call-chains/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 underline">alumnisignal.org</a>）</li>
+            <li>Zhejiang University Alumni Association of North Carolina（北卡浙大校友會 · <a href="https://zjuaanc.org/zh-tw/posts/2027-01-02-ai-skills-security-lecture-1-overview-threats-call-chains/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 underline">zjuaanc.org</a>）</li>
+            <li>AI Venture &amp; Impact Club（AI 創業公益俱樂部 · <a href="https://club.weiai.ai/zh-TW/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 underline">club.weiai.ai</a>）</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </div>
+</BaseLayout>
